@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.10"
 
 [[package]]
@@ -315,7 +315,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "mcp", specifier = ">=1.13.1" }]
+requires-dist = [{ name = "mcp", specifier = ">=1.13.1,<2" }]
 
 [[package]]
 name = "python-multipart"
